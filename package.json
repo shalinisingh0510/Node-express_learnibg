@@ -1,0 +1,24 @@
+{
+  "name": "node-express_learnibg",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shalinisingh0510/Node-express_learnibg.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shalinisingh0510/Node-express_learnibg/issues"
+  },
+  "homepage": "https://github.com/shalinisingh0510/Node-express_learnibg#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
